@@ -22,7 +22,9 @@ const AWAY_TIMEOUT = 5; // the away command must answer within this, or the scre
 const WAITS = [15, 30, 60, 120]; // idle seconds before looking, offered in the menu
 const HOWDY_CONFIG = ['/usr/local/etc/howdy/config.ini', '/etc/howdy/config.ini',
     '/usr/lib64/security/howdy/config.ini', '/lib/security/howdy/config.ini'];
-const INHIBIT_IDLE = 8; // GsmInhibitorFlag: something (a video, Caffeine) keeps the session awake
+// GsmInhibitorFlag idle (8) or suspend (4): a video, or Caffeine (which may allow the
+// screen to blank and only block sleep) keeps the computer awake, so don't lock.
+const INHIBIT_IDLE = 8 | 4;
 
 const fmt = (str, n) => str.replace('{n}', String(n));
 
