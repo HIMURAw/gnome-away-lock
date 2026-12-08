@@ -3,7 +3,7 @@ import GLib from 'gi://GLib';
 
 Gio._promisify(Gio.DBusConnection.prototype, 'call');
 
-// Before GNOME puts the computer to sleep for being idle, look once more: if Umut is sitting
+// Before GNOME puts the computer to sleep for being idle, look once more: if someone is sitting
 // there (reading, watching), the sleep waits; if nobody is there, it sleeps now. With Caffeine
 // on (or a video playing) none of this runs: the session is inhibited and never sleeps anyway.
 //
