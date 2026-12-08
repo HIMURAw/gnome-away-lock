@@ -2,7 +2,7 @@
 
 A GNOME Shell extension that locks the screen when you walk away from the computer, like Windows Hello's "lock when you're away". It uses your camera to tell whether someone is sitting there, and works with [Howdy](https://github.com/boltgolt/howdy) face unlock if you have it.
 
-<!-- screenshot: GNOME Quick Settings panel open with the "Away Lock" toggle switched on and its menu expanded: the "Start looking after" list (15 s, 30 s with a check mark, 1 min, 2 min), "Test the camera now" and a status line such as "Saw you at 14:32" -->
+<img src="screenshots/quick-settings.webp" alt="The Away Lock toggle and its menu in Quick Settings" width="360">
 
 Part of [himura-desktop](https://github.com/HIMURAw/himura-desktop), but it works on its own.
 
@@ -110,7 +110,7 @@ To find the right camera, run `v4l2-ctl --list-devices` (package `v4l-utils`), t
 
 ## Colour themes
 
-Away Lock has no colours of its own: it only adds a standard Quick Settings toggle, so it simply follows whatever theme your shell uses, including the Mor theme from [himura-desktop](https://github.com/HIMURAw/himura-desktop) and its `tema-rengi` colours. There is nothing to configure.
+Away Lock has no colours of its own: it only adds a standard Quick Settings toggle, so it simply follows whatever theme your shell uses, There is nothing to configure, and `glass-theme` from [himura-desktop](https://github.com/HIMURAw/himura-desktop) does not need to know about it.
 
 ## Troubleshooting
 

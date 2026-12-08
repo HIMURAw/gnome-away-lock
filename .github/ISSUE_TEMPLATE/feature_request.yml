@@ -1,0 +1,11 @@
+name: Idea
+description: Something Away Lock could do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What should Away Lock do, and when would you use it?
+    validations:
+      required: true
